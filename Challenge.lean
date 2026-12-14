@@ -25,7 +25,7 @@ universe u
 
 /-- For every positive integer `k`, a finite loopless digraph admits a path
 partition and `k` disjoint stable color classes whose combined size is at
-least the sum of the path lengths truncated at `k`. -/
+least the sum of the path vertex counts truncated at `k`. -/
 theorem pathPartitionDuality {V : Type u} [Fintype V]
     (arc : V → V → Prop) (loopless : ∀ v, ¬ arc v v) (k : ℕ) (hk : 0 < k) :
     ∃ (paths : Finset (List V)) (classes : Fin k → Finset V),
