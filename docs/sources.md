@@ -1,0 +1,9 @@
+# Mathematical sources
+
+The standard numerical formulation minimizes the sum of truncated path lengths over path partitions, and maximizes the number of colored vertices over partial colorings with disjoint stable classes. The Lean statement gives witnesses for the inequality between these two extrema. A path is a nonempty simple directed path, and stability excludes an arc in either direction between members of a color class. [Linial, *Extending the Greene–Kleitman theorem to directed graphs*](https://doi.org/10.1016/0097-3165(81)90029-7)
+
+Berge's stronger formulation prescribes an optimal partition and asks for a coloring that meets every path in as many distinct colors as its truncated length. Berger and Ben-Arroyo Hartman distinguish the numerical and strong versions and prove the strong version for two colors. The Challenge asks for the numerical inequality for every positive integer. [Berger and Ben-Arroyo Hartman](https://doi.org/10.1016/j.ejc.2006.10.003)
+
+The archived argument derives a certificate on a ranked spanning subdigraph using weighted assignment, then extracts stable sets in the original digraph using a directed forest. Herskovics gives a stable-cut characterization relevant to the acyclic step. De Paula Silva, da Silva and Lee also discuss the numerical conjecture and prove a related theorem allowing induced acyclic color classes. The Lean development uses stable classes. [Herskovics](https://doi.org/10.1016/j.dam.2015.07.039) · [De Paula Silva, da Silva and Lee](https://arxiv.org/abs/2603.17115v2)
+
+The project formalizes the numerical result in the November 30, 2026 model-generated manuscript. That archive describes its informal argument as unrefereed. The local mechanical checks are documented in the [README](../README.md). [Archived manuscript](https://github.com/graph-theory-AI/Graph-Theory-LLM-Proofs/blob/346c3b2a7166fac13e12bda4bea4f7588f4ec9f7/attacks_landmark/linial_berge_path_partition_duality/output.md)
