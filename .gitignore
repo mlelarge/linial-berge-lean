@@ -1,1 +1,4 @@
 /.lake/
+/.env
+/.private/
+/openmath_runs/

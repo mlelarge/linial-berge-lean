@@ -1,4 +1,8 @@
-import LinialBerge.Target
+module
+
+public import LinialBerge.Target
+
+@[expose] public section
 
 namespace LinialBerge
 

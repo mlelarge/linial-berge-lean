@@ -1,4 +1,8 @@
-import LinialBerge
+module
+
+public import LinialBerge
+
+@[expose] public section
 
 namespace LinialBerge
 

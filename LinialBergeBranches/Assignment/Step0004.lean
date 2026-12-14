@@ -1,5 +1,10 @@
-import LinialBergeBranches.Assignment.Step0003
-import LinialBerge.BranchTargets
+module
+
+public import LinialBergeBranches.Assignment.Step0003
+public import LinialBerge.BranchTargets
+public import Mathlib.Data.Fintype.Lattice
+
+@[expose] public section
 
 namespace LinialBerge
 

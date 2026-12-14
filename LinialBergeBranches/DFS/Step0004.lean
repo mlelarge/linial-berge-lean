@@ -1,5 +1,9 @@
-import LinialBergeBranches.DFS.Step0003
-import LinialBerge.BranchTargets
+module
+
+public import LinialBergeBranches.DFS.Step0003
+public import LinialBerge.BranchTargets
+
+@[expose] public section
 
 namespace LinialBerge.DFS
 

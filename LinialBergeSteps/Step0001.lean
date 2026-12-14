@@ -1,4 +1,8 @@
-import LinialBerge
+module
+
+public import LinialBerge
+
+@[expose] public section
 
 namespace LinialBerge
 
@@ -94,5 +98,3 @@ end LinialBerge
 -- and monotone under adding arcs.  Next: develop the union/cardinality facts
 -- for partial colorings and define an attained, finitely bounded maximum
 -- coloring size, with its monotonicity under arc inclusion.
-
-#print axioms LinialBerge.minPathNorm_le_of_arcIncluded

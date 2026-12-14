@@ -1,5 +1,9 @@
-import LinialBergeBranches.Assignment.Step0001
-import LinialBerge.BranchTargets
+module
+
+public import LinialBergeBranches.Assignment.Step0001
+public import LinialBerge.BranchTargets
+
+@[expose] public section
 
 namespace LinialBerge.Assignment
 

@@ -1,4 +1,20 @@
-import Mathlib
+module
+
+public import Mathlib.Algebra.BigOperators.Fin
+public import Mathlib.Algebra.Order.BigOperators.Group.Finset
+public import Mathlib.Combinatorics.Hall.Basic
+public import Mathlib.Data.Fintype.Order
+public import Mathlib.Data.Fintype.Sum
+public import Mathlib.Data.List.Chain
+public import Mathlib.Data.List.Nodup
+public import Mathlib.Logic.Equiv.Fintype
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.NormNum
+public import Mathlib.Tactic.Push
+public import Mathlib.Tactic.Ring
+public import Mathlib.Tactic.SplitIfs
+
+@[expose] public section
 
 namespace LinialBerge
 
@@ -106,5 +122,3 @@ def PathPartition.lift {H D : Digraph V} (P : PathPartition H)
   rfl
 
 end LinialBerge
-
-#print axioms LinialBerge.lift_norm_eq

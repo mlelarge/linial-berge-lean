@@ -1,4 +1,8 @@
-import LinialBergeSteps.Step0002
+module
+
+public import LinialBergeSteps.Step0002
+
+@[expose] public section
 
 namespace LinialBerge
 
