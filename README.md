@@ -1,6 +1,6 @@
 # The numerical Linial–Berge path partition inequality
 
-[Read the mathematical proof](https://github.com/graph-theory-AI/Graph-Theory-LLM-Proofs/blob/346c3b2a7166fac13e12bda4bea4f7588f4ec9f7/attacks_landmark/linial_berge_path_partition_duality/output.md#phase-2--proof) · [Lean proof](https://github.com/mlelarge/linial-berge-lean/blob/5467e570552ed2055de1a8471d3af5b4d5b322bc/LinialBergeSteps/Step0017.lean#L261-L264) · [Rocq proof](https://github.com/graph-theory-AI/graph-conjectures-rocq/blob/439d58b07a6171ca78d214f677323be84cc06aa0/theories/digraph/OPG_linial_digraph_path_partition_k_norm/linial.v#L189-L231)
+[Read the mathematical proof](https://github.com/graph-theory-AI/Graph-Theory-LLM-Proofs/blob/346c3b2a7166fac13e12bda4bea4f7588f4ec9f7/attacks_landmark/linial_berge_path_partition_duality/output.md#phase-2--proof) · [Lean proof](LinialBergeSteps/Step0017.lean#L261-L264) · [Rocq proof](https://github.com/graph-theory-AI/graph-conjectures-rocq/blob/439d58b07a6171ca78d214f677323be84cc06aa0/theories/digraph/OPG_linial_digraph_path_partition_k_norm/linial.v#L189-L231)
 
 For every finite loopless digraph and every positive integer *k*, there is a partition into directed paths and a partial coloring with *k* disjoint stable classes such that the number of colored vertices is at least the partition's *k*-norm. A path with *m* vertices contributes min(*k*, *m*) to that norm. Minimizing over partitions and maximizing over colorings gives the numerical inequality **πₖ(D) ≤ αₖ(D)**. Opposite arcs, isolated vertices, and the empty digraph are allowed.
 
@@ -18,7 +18,7 @@ lake build
 
 The deliberately open theorem in `Challenge.lean` describes what Palomar should check. The independently built Solution supplies the proof. The audit checks the original theorem's type and checks the public Solution declaration for transitive axioms outside `propext`, `Quot.sound`, and `Classical.choice`.
 
-The Lean 4.35.0 Comparator matched the public statement and proof. Lean’s kernel and the con-ron binary pinned by Palomar both accepted the exported solution. Con-ron checked 9,263 declarations. [Passing Palomar preflight](https://github.com/mlelarge/linial-berge-lean/actions/runs/49377864283) · [Checker revision used for this run](https://github.com/PalomarRegistry/PalomarSubmission/blob/e54accd4d2753bddebc7a485cad6f6ca73ec6df5/checker-revisions.json)
+The Lean 4.35.0 Comparator matched the public statement and proof on commit `5467e57` (the Lean sources are unchanged since then). Lean’s kernel and the con-ron binary pinned by Palomar both accepted the exported solution. Con-ron checked 9,263 declarations. [Passing Palomar preflight on 5467e57](https://github.com/mlelarge/linial-berge-lean/actions/runs/49377864283) · [Checker revision used for this run](https://github.com/PalomarRegistry/PalomarSubmission/blob/e54accd4d2753bddebc7a485cad6f6ca73ec6df5/checker-revisions.json)
 
 ## Run the Palomar preflight on GitHub
 

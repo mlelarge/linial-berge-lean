@@ -42,6 +42,13 @@ sources:
     type: paper
     relationship: background
 
+related_formalizations:
+  - id: https://github.com/graph-theory-AI/graph-conjectures-rocq/blob/439d58b07a6171ca78d214f677323be84cc06aa0/theories/digraph/OPG_linial_digraph_path_partition_k_norm/linial.v
+    relationship: independent
+    note: >-
+      Independent Rocq formalization of the same archived manuscript in the
+      graph-conjectures-rocq project, recorded as accepted on December 8, 2026.
+
 status:
   scope: >-
     The proof establishes the numerical inequality for arbitrary finite loopless
